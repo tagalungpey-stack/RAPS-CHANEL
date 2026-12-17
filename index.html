@@ -83,6 +83,23 @@ body{
   filter:blur(10px);animation:floor 6s ease-in-out infinite}
 @keyframes floor{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(.82);opacity:.4}}
 
+
+.crest{overflow:visible}
+.pfp{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;
+  filter:saturate(1.05) contrast(1.04);
+  box-shadow:inset 0 0 0 1px rgba(34,255,136,.35)}
+.crest::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle at 50% 30%,transparent 45%,rgba(2,20,12,.55) 100%),
+             linear-gradient(180deg,rgba(34,255,136,.10),transparent 40%);
+  box-shadow:inset 0 0 26px rgba(0,255,120,.35)}
+.crown{position:absolute;right:-2px;bottom:-2px;width:34px;height:34px;border-radius:50%;
+  display:grid;place-items:center;z-index:3;
+  background:radial-gradient(circle at 40% 30%,rgba(0,255,140,.35),rgba(2,14,8,.98));
+  border:1px solid rgba(34,255,136,.7);
+  box-shadow:0 0 16px rgba(0,255,120,.65),inset 0 0 12px rgba(0,255,120,.25)}
+.crown svg{width:18px;height:18px;fill:#b6ffd8;filter:drop-shadow(0 0 6px rgba(34,255,136,.95));
+  animation:crownPulse 2.6s ease-in-out infinite}
+
 /* --- judul glitch --- */
 h1{font-family:"JetBrains Mono",monospace;font-size:21px;font-weight:800;letter-spacing:2.6px;
   color:#eafff3;position:relative;display:inline-block;
@@ -181,13 +198,10 @@ a.ig .ic{background:linear-gradient(150deg,#f9ce34,#ee2a7b 52%,#6228d7);
   <div class="inner">
     <div class="glowfloor"></div>
     <div class="crest">
-      <svg viewBox="0 0 64 64" aria-hidden="true">
-        <path fill="#b6ffd8" d="M8 47l4-27 13 11 7-15 7 15 13-11 4 27z"/>
-        <rect x="8" y="49" width="48" height="6" rx="3" fill="#b6ffd8"/>
-        <circle cx="12" cy="17" r="3.4" fill="#22ff88"/>
-        <circle cx="32" cy="11" r="3.4" fill="#22ff88"/>
-        <circle cx="52" cy="17" r="3.4" fill="#22ff88"/>
-      </svg>
+      <img class="pfp" src="profile.jpg" alt="RAPS CHANEL">
+      <span class="crown">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 47l4-27 13 11 7-15 7 15 13-11 4 27z"/><rect x="8" y="49" width="48" height="6" rx="3"/></svg>
+      </span>
     </div>
 
     <h1 data-t="RAPS CHANEL">RAPS CHANEL</h1>
